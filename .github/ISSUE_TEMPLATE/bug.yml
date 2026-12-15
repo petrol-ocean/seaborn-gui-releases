@@ -1,0 +1,50 @@
+name: "오류 신고 (Bug report)"
+description: "프로그램이 잘못 동작합니다 · Something does not work"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이 글은 **누구나 볼 수 있는 공개 이슈**입니다. 이름 · 소속 · 연구 데이터 · 서버 주소 · 파일 경로는 적지 마세요.
+        This issue is **public**. Do not include names, affiliations, research data, server addresses or file paths.
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps"
+      description: "작업 순서 · What you did, step by step"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected"
+      description: "기대한 결과 · What you expected"
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual result"
+      description: "실제 결과 · What happened instead"
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: "Frequency"
+      description: "재현 빈도 · How often"
+      options:
+        - "항상 (Always)"
+        - "자주 (Often)"
+        - "가끔 (Sometimes)"
+        - "한 번 (Once)"
+  - type: input
+    id: version
+    attributes:
+      label: "SeaBorn version"
+      description: "도움말 > SeaBorn 정보 · Help > About"
+      placeholder: "1.13.0"
+  - type: input
+    id: os
+    attributes:
+      label: "OS"
+      placeholder: "Windows 11"
