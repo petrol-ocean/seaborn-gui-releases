@@ -1,0 +1,27 @@
+name: "기능 제안 (Feature request)"
+description: "새 기능을 제안합니다 · Suggest a new feature"
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이 글은 **누구나 볼 수 있는 공개 이슈**입니다. 이름 · 소속 · 연구 데이터 · 서버 주소 · 파일 경로는 적지 마세요.
+        This issue is **public**. Do not include names, affiliations, research data, server addresses or file paths.
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: "Suggestion"
+      description: "제안 내용과 쓰려는 상황 · What you suggest and when you would use it"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "SeaBorn version"
+      placeholder: "1.13.0"
+  - type: input
+    id: os
+    attributes:
+      label: "OS"
+      placeholder: "Windows 11"
